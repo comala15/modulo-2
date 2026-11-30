@@ -1,0 +1,63 @@
+import ekko from './assets/images (1).jpg'
+import vi from './assets/images (6).jpg'
+import jinx from './assets/images.jpg'
+import vander from './assets/images (2).jpg'
+import vikto from './assets/images (8).jpg'
+import silco from './assets/images (11).jpg'
+import mell from './assets/images (5).jpg'
+import jayce from './assets/images (9).jpg'
+import caitlyn from './assets/images (10).jpg'
+import heimerdinger from './assets/images (7).jpg'
+import './App.css'
+
+function Header() {
+  return (
+    <> 
+    <h1>ARCANE</h1>
+<h1>Top 10 personagens</h1>
+    </>)
+}
+function Card(dados) {
+
+  return (
+    <>
+      <div className="card" >
+        <div>
+          <img src={dados.imagem} />
+          <h1>{dados.h1}</h1>
+          <h2>{dados.h2}</h2>
+          <p>{dados.p}</p>
+        </div>
+      </div>
+
+
+    </>
+  )
+
+}
+function Caixa() {
+  return (
+    <>
+      <Card imagem={ekko} h1="Ekko " />
+      <Card imagem={vi} h1="Vi " />
+      <Card imagem={jinx} h1="Jinx" />
+      <Card imagem={vander} h1="Vander" />
+      <Card imagem={vikto} h1="Viktor" />
+      <Card imagem={silco} h1="Silco" />
+      <Card imagem={mell} h1="Mell" />
+      <Card imagem={jayce} h1="Jayce" />
+      <Card imagem={caitlyn} h1="Caitlyn" />
+      <Card imagem={heimerdinger} h1="Heimerdinger" />
+    </>
+  )
+}
+
+function App() {
+  return (
+    <>
+    <Header />
+      <Caixa />
+    </>
+  )
+}
+export default App
